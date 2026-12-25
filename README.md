@@ -4,7 +4,7 @@
 
 ## Where Intelligence Learns to Build
 
-AI operating systems, apps, AI cinema, Sudanese voice & AI Command Center. Libya & Sudan to the world.
+AI operating systems, apps, AI cinema, Sudanese & Libyan voices, AI Command Center. Libya & Sudan to the world.
 
 NoonBuilt builds practical intelligence for real work: systems that help organizations run, create, communicate, and grow — starting from Libya and Sudan, for the world.
 
@@ -13,7 +13,7 @@ NoonBuilt builds practical intelligence for real work: systems that help organiz
 - **AI operating systems** — intelligent workflows that connect people, data, and decisions.
 - **Apps** — focused digital products for everyday operations and services.
 - **AI cinema** — AI-assisted film and visual storytelling.
-- **Sudanese voice** — voice technology that speaks with Sudanese identity and dialect.
+- **Sudanese & Libyan voices** — voice technology that speaks with Sudanese and Libyan identity and dialect.
 - **AI Command Center** — a central place to direct, monitor, and coordinate AI-powered work.
 
 ## Our systems
