@@ -1,3 +1,5 @@
+![NoonBuilt — Where Intelligence Learns to Build](https://noonbuilt-website.pages.dev/assets/cover.jpg)
+
 # NoonBuilt
 
 ## Where Intelligence Learns to Build
